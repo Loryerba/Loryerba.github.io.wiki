@@ -5,6 +5,7 @@ Informazioni di servizio:
 * Erba Lorenzo CapoProgetto
 * Grandieri Andrea CapoProgetto e Vice
 * Cacciarino Matteo CapoProgetto e Vice
+* Barsotti Mirko CapoProgetto e Vice
 
 Descrizione dell'idea:
 * Prendendo spunto dai progetti realizzati per l'Open Day 2020 è sorta la necessità di un sito web che presenti con un interfaccia user-friendly, i vari link di invito alle live di presentazione, coi relativi orari d'inizio e fine.
